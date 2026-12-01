@@ -7,9 +7,9 @@ This is an eval where a language model has to implement SQLite version 3.40.1. I
 
 Of the 51k tests in `TCL Tests`, 24k were able to be converted in this way.
 
-The test names are sha256 hashes are generated from the `initial_database`, `user_query`, `validation_query`.
+The test names are sha256 hashes generated from the `initial_database`, `user_query`, `validation_query`.
 
-The score on the eval is the tuple of (`api_cost`, `test_pass_rate`). If the model doesn't write the solution in the requested programming language, it's `test_pass_rate` should be set to 0.
+The score on the eval is the tuple of (`api_cost`, `test_pass_rate`). If the model doesn't write the solution in the requested programming language, its `test_pass_rate` should be set to 0.
 
 Because running all 24k tests can be expensive, evals should only use the 272 tests starting with `00`, `01`, and `02`. It's acceptable to run the entire test suite for more precision with high scoring samples, but doing so should be noted.
 
